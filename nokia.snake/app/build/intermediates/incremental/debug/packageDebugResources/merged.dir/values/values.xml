@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nokia_background">#c7f0d8</color>
+    <color name="nokia_dark">#43523d</color>
+    <color name="nokia_light">#c7f0d8</color>
+    <color name="nokia_medium">#8aa88a</color>
+    <string name="app_name">Retro Snake</string>
+    <style name="Theme.NokiaSnake" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorBackground">@color/nokia_background</item>
+        <item name="android:statusBarColor">@color/nokia_dark</item>
+        <item name="android:navigationBarColor">@color/nokia_dark</item>
+    </style>
+</resources>

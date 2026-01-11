@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NokiaSnake" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorBackground">@color/nokia_background</item>
+        <item name="android:statusBarColor">@color/nokia_dark</item>
+        <item name="android:navigationBarColor">@color/nokia_dark</item>
+    </style>
+</resources>

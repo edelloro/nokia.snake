@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="500" viewBox="0 0 1024 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background - Nokia LCD green -->
+  <rect width="1024" height="500" fill="#c7f0d8"/>
+
+  <!-- Border frame -->
+  <rect x="20" y="20" width="984" height="460" fill="none" stroke="#43523d" stroke-width="8" rx="16"/>
+
+  <!-- Nokia style header -->
+  <text x="512" y="80" font-family="monospace" font-size="32" fill="#43523d" text-anchor="middle">NOKIA</text>
+
+  <!-- Main title -->
+  <text x="512" y="160" font-family="monospace" font-size="72" font-weight="bold" fill="#43523d" text-anchor="middle">SNAKE</text>
+
+  <!-- Snake illustration -->
+  <rect x="280" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="320" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="360" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="400" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="440" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="480" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="520" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="560" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="600" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="640" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="680" y="200" width="40" height="40" fill="#43523d"/>
+  <rect x="680" y="240" width="40" height="40" fill="#43523d"/>
+  <rect x="680" y="280" width="40" height="40" fill="#43523d"/>
+  <rect x="640" y="280" width="40" height="40" fill="#43523d"/>
+  <rect x="600" y="280" width="40" height="40" fill="#43523d"/>
+
+  <!-- Snake eye -->
+  <rect x="610" y="290" width="12" height="12" fill="#c7f0d8"/>
+
+  <!-- Food -->
+  <rect x="360" y="280" width="40" height="40" fill="#43523d"/>
+  <rect x="200" y="320" width="40" height="40" fill="#43523d"/>
+  <rect x="480" y="360" width="40" height="40" fill="#43523d"/>
+
+  <!-- Tagline -->
+  <text x="512" y="440" font-family="monospace" font-size="28" fill="#43523d" text-anchor="middle">Classic Retro Gaming Experience</text>
+</svg>

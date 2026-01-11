@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color nokia_background
+color nokia_dark
+color nokia_light
+color nokia_medium
+drawable arrow_down
+drawable arrow_left
+drawable arrow_right
+drawable arrow_up
+drawable dpad_button
+drawable dpad_center
+drawable ic_launcher_foreground
+id btnDown
+id btnLeft
+id btnRight
+id btnUp
+id gameView
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.NokiaSnake

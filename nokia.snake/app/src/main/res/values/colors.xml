@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Authentic Nokia 3310 LCD colors - mint green monochrome -->
+    <color name="nokia_background">#c7f0d8</color>
+    <color name="nokia_dark">#43523d</color>
+    <color name="nokia_light">#c7f0d8</color>
+    <color name="nokia_medium">#8aa88a</color>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/nokia_background"
+    android:padding="8dp">
+
+    <!-- Game Screen Area - styled like Nokia LCD (70% of screen) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="7"
+        android:layout_margin="8dp"
+        android:background="@color/nokia_light"
+        android:padding="4dp">
+
+        <com.nokia.snake.SnakeGameView
+            android:id="@+id/gameView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/nokia_background"/>
+
+    </FrameLayout>
+
+    <!-- D-Pad Controller (30% of screen) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:layout_gravity="center_horizontal"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center">
+
+            <!-- Up Button -->
+            <Button
+                android:id="@+id/btnUp"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/dpad_button"
+                android:drawableTop="@drawable/arrow_up"
+                android:paddingTop="12dp"/>
+
+            <!-- Down Button -->
+            <Button
+                android:id="@+id/btnDown"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_centerHorizontal="true"
+                android:layout_alignParentBottom="true"
+                android:background="@drawable/dpad_button"
+                android:drawableBottom="@drawable/arrow_down"
+                android:paddingBottom="12dp"/>
+
+            <!-- Left Button -->
+            <Button
+                android:id="@+id/btnLeft"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/dpad_button"
+                android:drawableStart="@drawable/arrow_left"
+                android:paddingStart="12dp"
+                android:paddingEnd="0dp"/>
+
+            <!-- Right Button -->
+            <Button
+                android:id="@+id/btnRight"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/dpad_button"
+                android:drawableEnd="@drawable/arrow_right"
+                android:paddingEnd="12dp"
+                android:paddingStart="0dp"/>
+
+            <!-- Center decoration -->
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_centerInParent="true"
+                android:background="@drawable/dpad_center"/>
+
+        </RelativeLayout>
+
+    </FrameLayout>
+
+</LinearLayout>

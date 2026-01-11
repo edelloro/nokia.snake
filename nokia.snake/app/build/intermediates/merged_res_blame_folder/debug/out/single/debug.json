@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_arrow_right.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\arrow_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_dpad_button.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\dpad_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_arrow_up.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\arrow_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_arrow_left.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\arrow_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_dpad_center.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\dpad_center.xml"
+    },
+    {
+        "merged": "com.nokia.snake.app-merged_res-27:/layout_activity_main.xml.flat",
+        "source": "com.nokia.snake.app-main-29:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-merged_res-27:\\drawable_arrow_down.xml.flat",
+        "source": "C:\\Users\\ericd\\.gradle\\daemon\\8.2\\com.nokia.snake.app-main-29:\\drawable\\arrow_down.xml"
+    }
+]
